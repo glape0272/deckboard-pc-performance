@@ -1,0 +1,7 @@
+name: PC Performance Meter
+package: deckboard-pc-performance
+version: 0.1.0
+description: Display CPU usage, memory usage, and system uptime on Deckboard
+author: glape0272
+license: MIT
+repository: "https://github.com/glape0272/deckboard-pc-performance"

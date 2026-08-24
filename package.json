@@ -1,0 +1,41 @@
+{
+  "name": "deckboard-pc-performance",
+  "version": "0.1.0",
+  "description": "Display PC performance metrics on Deckboard",
+  "main": "index.js",
+  "scripts": {
+    "build": "deckboard-kit --build",
+    "install:deckboard": "deckboard-kit --install",
+    "check": "node --check index.js && node --check lib/system-metrics.js",
+    "validate": "npm run check"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/glape0272/deckboard-pc-performance.git"
+  },
+  "keywords": [
+    "deckboard",
+    "extension",
+    "performance",
+    "node"
+  ],
+  "files": [
+    "index.js",
+    "lib"
+  ],
+  "author": "glape0272",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/glape0272/deckboard-pc-performance/issues"
+  },
+  "homepage": "https://github.com/glape0272/deckboard-pc-performance#readme",
+  "engines": {
+    "node": ">=12"
+  },
+  "dependencies": {
+    "deckboard-kit": "0.3.0"
+  },
+  "devDependencies": {
+    "deckboard-kit-cli": "^1.1.3"
+  }
+}
